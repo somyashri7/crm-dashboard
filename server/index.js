@@ -9,7 +9,12 @@ dotenv.config();
 
 const app = express();
 app.use(cors({
-  origin: ['http://localhost:3000', 'http://localhost:3001'],
+  origin: [
+    'http://localhost:3000',
+    'http://localhost:3001',
+    'https://crm-dashboard-eight-brown.vercel.app',
+    'https://crm-dashboard-git-main-somyas-projects-7d273904.vercel.app'
+  ],
   credentials: true
 }));
 app.use(express.json());
